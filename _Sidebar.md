@@ -1,0 +1,1 @@
+![](https://github.com/ggarciaf01/3-Base-Buscaminas-Github/blob/master/mina.png)
