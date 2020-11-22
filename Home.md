@@ -14,4 +14,4 @@
 
 * [Mejores Propuestas.](https://github.com/ggarciaf01/3-Base-Buscaminas-Github/wiki/Mejores-propuestas)
 
-* [Página web del autor,](https://github.com/ggarciaf01)
+* [Página web del autor.](https://github.com/ggarciaf01)
